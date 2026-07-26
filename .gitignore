@@ -1,0 +1,9 @@
+# Dataset archives — hosted on Zenodo, not in git
+# https://zenodo.org/records/21612742
+datasets/
+
+# Local editor/tool settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store
