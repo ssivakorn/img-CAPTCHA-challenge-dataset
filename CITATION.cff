@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the paper below."
+title: "Image CAPTCHA Dataset"
+abstract: >-
+  Image CAPTCHA challenges collected from Google reCaptcha v1.0 and Facebook
+  image CAPTCHA during early-mid 2015: 700 reCaptcha challenges (7,000 images),
+  200 Facebook challenges, and 3,000 human-labeled reCaptcha images.
+type: dataset
+authors:
+  - family-names: Sivakorn
+    given-names: Suphannee
+  - family-names: Polakis
+    given-names: Jason
+  - family-names: Keromytis
+    given-names: Angelos D.
+license: MIT
+repository-code: "https://github.com/ssivakorn/img-CAPTCHA-challenge-dataset"
+url: "https://zenodo.org/records/21612742"
+keywords:
+  - captcha
+  - recaptcha
+  - dataset
+  - computer-vision
+  - security
+preferred-citation:
+  type: conference-paper
+  title: "I Am Robot: (Deep) Learning to Break Semantic Image CAPTCHAs"
+  authors:
+    - family-names: Sivakorn
+      given-names: Suphannee
+    - family-names: Polakis
+      given-names: Jason
+    - family-names: Keromytis
+      given-names: Angelos D.
+  collection-title: "2016 IEEE European Symposium on Security and Privacy (EuroS&P)"
+  publisher:
+    name: IEEE
+  year: 2016
+  month: 3
+  start: 388
+  end: 403
+  doi: "10.1109/EuroSP.2016.37"

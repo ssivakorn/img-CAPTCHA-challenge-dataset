@@ -100,3 +100,25 @@ e.g., `fe7d3d349b44cca3e7704a103fafa55f_soup.png`, `ff059aff88fb0caf2e6d2ecc2d5a
 ### Download
 
 The link to download is here: [img_labeled_3000.tar.gz](https://zenodo.org/records/21612742/files/img_labeled_3000.tar.gz?download=1) (73 MB, MD5 `5e20b4422fdf4ea4785ac39b8de6841a`).
+
+---
+
+## Citation
+
+If you use this dataset, please cite:
+
+> S. Sivakorn, J. Polakis and A. D. Keromytis, "I Am Robot: (Deep) Learning to
+> Break Semantic Image CAPTCHAs," *2016 IEEE European Symposium on Security and
+> Privacy (EuroS&P)*, 2016, pp. 388-403, doi: 10.1109/EuroSP.2016.37.
+
+```bibtex
+@inproceedings{sivakorn2016iamrobot,
+  author    = {Sivakorn, Suphannee and Polakis, Jason and Keromytis, Angelos D.},
+  title     = {I Am Robot: (Deep) Learning to Break Semantic Image CAPTCHAs},
+  booktitle = {2016 IEEE European Symposium on Security and Privacy (EuroS\&P)},
+  pages     = {388--403},
+  year      = {2016},
+  publisher = {IEEE},
+  doi       = {10.1109/EuroSP.2016.37}
+}
+```
